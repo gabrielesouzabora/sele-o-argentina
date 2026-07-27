@@ -1,0 +1,135 @@
+:root {
+    --albiceleste: #75AADB;
+    --sol-de-mayo: #FCBF49;
+    --dark: #1E1E24;
+    --card-bg: #FFFFFF;
+    --selected-color: #2ECC71;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #F4F6F9;
+    color: var(--dark);
+    padding-bottom: 40px;
+}
+
+.hero {
+    background: linear-gradient(135deg, var(--albiceleste) 0%, #005691 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Seção de Títulos */
+.section-title {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.section-title h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+}
+
+.trophy-filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-trophy {
+    border: 2px solid var(--albiceleste);
+    background: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-trophy.active, .btn-trophy:hover {
+    background-color: var(--albiceleste);
+    color: white;
+}
+
+/* Painel do 11 Titular */
+.custom-team-bar {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    border-left: 6px solid var(--sol-de-mayo);
+}
+
+.team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.btn-clear {
+    background: #FF4D4D;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.selected-list {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-height: 40px;
+    align-items: center;
+}
+
+.empty-msg {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.player-tag {
+    background: #E8F4FC;
+    border: 1px solid var(--albiceleste);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Filtros por Posição */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    background: #E2E8F0;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.

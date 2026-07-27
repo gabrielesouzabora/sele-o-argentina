@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleção Argentina - Monte seu Time</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>🇦🇷 Selección Argentina</h1>
+            <p>Monte seu 11 titular e filtre os campeões</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="section-title">
+            <h2>🏆 Filtrar por Título Conquistado</h2>
+            <div class="trophy-filters">
+                <button class="btn-trophy active" onclick="filtrarPorTitulo('todos')">Todos os Jogadores</button>
+                <button class="btn-trophy" onclick="filtrarPorTitulo('WC2022')">🏆 Copa do Mundo 2022</button>
+                <button class="btn-trophy" onclick="filtrarPorTitulo('CA2024')">🏆 Copa América 2024</button>
+            </div>
+        </section>
+
+        <section class="custom-team-bar">
+            <div class="team-header">
+                <h2>📋 Seu 11 Titular (<span id="count">0</span>/11)</h2>
+                <button class="btn-clear" onclick="limparSelecao()">Limpar Selección</button>
+            </div>
+            <div id="selected-list" class="selected-list">
+                <p class="empty-msg">Clique nos cards abaixo para convocar seus jogadores.</p>
+            </div>
+        </section>
+
+        <section class="filters">
+            <button class="btn active-pos" onclick="filtrarPosicao('todos')">Todas Posições</button>
+            <button class="btn" onclick="filtrarPosicao('Goleiro')">Goleiros</button>
+            <button class="btn" onclick="filtrarPosicao('Defensor')">Defensores</button>
+            <button class="btn" onclick="filtrarPosicao('Meio-Campista')">Meias</button>
+            <button class="btn" onclick="filtrarPosicao('Atacante')">Atacantes</button>
+        </section>
+
+        <section id="players-grid" class="grid"></section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
